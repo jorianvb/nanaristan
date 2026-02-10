@@ -89,7 +89,8 @@ export default function LoginForm() {
             </form>
 
             <div className="mt-6 text-center">
-                <button
+                {/*TODO à enlever quand on aura sécurisé les connexions */}
+                {/*<button
                     onClick={() => {
                         setIsSignUp(!isSignUp)
                         setError('')
@@ -97,7 +98,7 @@ export default function LoginForm() {
                     className="text-blue-400 hover:underline text-sm"
                 >
                     {isSignUp ? 'Déjà un compte ? Se connecter' : 'Pas de compte ? S\'inscrire'}
-                </button>
+                </button>*/}
             </div>
         </div>
     )
